@@ -1,0 +1,28 @@
+Title: Self-RAG Architecture
+Category: architectures
+Keywords: self-rag, reflective, verification, adaptive retrieval
+
+Content:
+
+                Self-RAG (Self-Reflective Retrieval-Augmented Generation) introduces reflection mechanisms 
+                to improve retrieval and generation quality. It was proposed to address limitations of 
+                Traditional RAG by adding critical thinking capabilities.
+                
+                Self-RAG Key Features:
+                - Retrieval Judgement: Decides whether retrieval is needed for a given query
+                - Passage Relevance: Assesses relevance of each retrieved document
+                - Generation Verification: Verifies the accuracy of generated statements
+                - Reflection Tokens: Special tokens that indicate retrieval and reflection decisions
+                
+                Self-RAG Process:
+                1. Decide if retrieval is needed (retrieve on demand)
+                2. If retrieval needed, fetch documents and assess their relevance
+                3. Generate response while incorporating reflection tokens
+                4. Use verified information to produce final output
+                
+                Advantages:
+                - Adaptive retrieval based on query complexity
+                - Quality control over retrieved documents
+                - Improved factuality through verification
+                - Better resource utilization
+                

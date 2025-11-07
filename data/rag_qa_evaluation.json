@@ -1,0 +1,11 @@
+[
+  {
+    "question": "What is Retrieval-Augmented Generation and what are its main components?",
+    "ground_truth": "Retrieval-Augmented Generation (RAG) is a natural language processing technique that combines information retrieval with text generation. Its main components are a retriever that fetches relevant documents from a knowledge base and a generator that produces responses based on the retrieved documents.",
+    "category": "fundamentals",
+    "difficulty": "easy",
+    "expected_docs": [
+      "rag-001"
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture, pipeline, limitations
+
+Content:
+
+                Traditional RAG follows a straightforward pipeline:
+                
+                1. Query Processing: The user query is processed and encoded
+                2. Document Retrieval: The retriever searches for relevant documents using vector similarity
+                3. Context Augmentation: Retrieved documents are combined with the original query
+                4. Response Generation: The generator produces a response using the augmented context
+                
+                Key characteristics of Traditional RAG:
+                - Uses dense passage retrieval with bi-encoder architecture
+                - Typically employs FAISS or similar vector databases for efficient similarity search
+                - Implements top-k retrieval where k documents are retrieved
+                - Simple concatenation of retrieved passages as context
+                
+                Limitations of Traditional RAG:
+                - No quality assessment of retrieved documents
+                - Fixed number of retrieved passages regardless of query complexity
+                - No verification of generated content accuracy
+                - Potential for irrelevant context contamination
+                

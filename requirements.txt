@@ -1,12 +1,13 @@
-langchain
-langchain-community
-langchain-openai
-faiss-cpu
+# Core frameworks (light versions)
+llama-index-core>=0.10.0
+langchain-core>=0.1.0
 
-llama-index
-llama-index-embeddings-openai
+# Simple dependencies (no PyTorch)
+scikit-learn>=1.3.0
+numpy>=1.21.0
+pandas>=1.5.0
+nltk>=3.8.0
 
-farm-haystack
-sentence-transformers
-
-python-dotenv
+# File processing
+pymupdf>=1.23.0
+python-dotenv>=1.0.0

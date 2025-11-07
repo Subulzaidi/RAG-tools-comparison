@@ -1,0 +1,34 @@
+Title: Advanced RAG Techniques
+Category: techniques
+Keywords: advanced techniques, query transformation, re-ranking, multi-hop
+
+Content:
+
+                Advanced RAG techniques address common challenges and improve performance:
+                
+                Query Transformation:
+                - Query expansion using related terms
+                - Hypothetical document embedding (HyDE)
+                - Multi-query generation for complex questions
+                
+                Retrieval Optimization:
+                - Re-ranking retrieved documents
+                - Multi-vector retrieval with different representations
+                - Hybrid search combining dense and sparse retrieval
+                
+                Generation Enhancement:
+                - Step-back prompting for complex reasoning
+                - Verification and self-correction mechanisms
+                - Structured output generation
+                
+                Architecture Improvements:
+                - Iterative retrieval for multi-hop reasoning
+                - Recursive retrieval for comprehensive coverage
+                - Agent-based RAG for dynamic decision making
+                
+                These techniques help overcome limitations like:
+                - Insufficient context from single retrieval
+                - Poor handling of complex, multi-faceted queries
+                - Ineffective use of retrieved information
+                - Lack of verification and correction mechanisms
+                

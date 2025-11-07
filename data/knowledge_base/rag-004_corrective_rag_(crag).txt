@@ -1,0 +1,28 @@
+Title: Corrective RAG (CRAG)
+Category: architectures
+Keywords: corrective rag, crag, correctness assessment, knowledge refinement
+
+Content:
+
+                Corrective RAG (CRAG) enhances traditional RAG by incorporating a correctness assessment 
+                mechanism for retrieved documents. It addresses the problem of retrieving irrelevant or 
+                incorrect information that can mislead the generator.
+                
+                CRAG Core Components:
+                - Correctness Assessor: Evaluates the quality and relevance of retrieved documents
+                - Knowledge Refinement: Filters, reweights, or supplements retrieved knowledge
+                - Confidence-based Retrieval: Uses confidence scores to determine retrieval strategy
+                
+                CRAG Workflow:
+                1. Initial retrieval of documents
+                2. Correctness assessment using lightweight evaluator
+                3. If confidence is low, perform web search for supplemental information
+                4. Knowledge refinement through filtering and weighting
+                5. Generate response using refined context
+                
+                Key Benefits:
+                - Robustness to noisy retrieval results
+                - Dynamic knowledge supplementation
+                - Improved accuracy through correctness verification
+                - Better handling of ambiguous or complex queries
+                

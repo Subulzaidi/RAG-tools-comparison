@@ -1,0 +1,3 @@
+framework,total_questions,successful_answers,success_rate,average_sources,average_answer_length
+SimpleRAG,1,1,1.0,2.0,262.0
+LlamaIndexSimple,1,1,1.0,3.0,377.0

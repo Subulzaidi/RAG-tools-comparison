@@ -1,0 +1,34 @@
+Title: GraphRAG Architecture
+Category: architectures
+Keywords: graphrag, knowledge graph, graph retrieval, community detection
+
+Content:
+
+                GraphRAG represents a significant evolution in RAG architectures by incorporating 
+                graph-based knowledge representation and reasoning. Instead of treating documents 
+                as isolated chunks, GraphRAG builds a knowledge graph from the entire corpus.
+                
+                GraphRAG Key Components:
+                - Knowledge Graph Construction: Extracts entities and relationships from documents
+                - Graph-based Retrieval: Uses graph algorithms for information retrieval
+                - Community Detection: Identifies related concepts and topics
+                - Graph Neural Networks: For sophisticated reasoning over connected information
+                
+                GraphRAG Process:
+                1. Build knowledge graph from document collection
+                2. Extract entities, relationships, and community structures
+                3. Use graph traversal for comprehensive retrieval
+                4. Leverage graph reasoning for complex query answering
+                
+                Advantages:
+                - Better handling of complex, multi-hop queries
+                - Improved contextual understanding through relationships
+                - Ability to reason across multiple documents
+                - Enhanced discovery of implicit connections
+                
+                Use Cases:
+                - Complex research questions
+                - Multi-document reasoning
+                - Relationship discovery
+                - Comprehensive literature reviews
+                

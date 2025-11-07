@@ -1,0 +1,16 @@
+[
+  {
+    "framework": "SimpleRAG",
+    "question": "What is Retrieval-Augmented Generation and what are its main components?",
+    "answer": "Based on retrieved documents: Document 1: Title: Retrieval-Augmented Generation Fundamentals\nCategory: fundamentals\nKeywords: rag, retrieval, ... Document 2: Title: Self-RAG Architecture\nCategory: architectures\nKeywords: self-rag, reflective, verification, a... ",
+    "sources_count": 2,
+    "success": true
+  },
+  {
+    "framework": "LlamaIndexSimple",
+    "question": "What is Retrieval-Augmented Generation and what are its main components?",
+    "answer": "Based on relevant documents: Document 1: Title: RAG Implementation Tools Comparison\r\nCategory: tools\r\nKeywords: llamaindex, langchain, haysta... Document 2: Title: Retrieval-Augmented Generation Fundamentals\r\nCategory: fundamentals\r\nKeywords: rag, retrieval... Document 3: Title: Traditional RAG Architecture\r\nCategory: architectures\r\nKeywords: traditional rag, architectur... ",
+    "sources_count": 3,
+    "success": true
+  }
+]

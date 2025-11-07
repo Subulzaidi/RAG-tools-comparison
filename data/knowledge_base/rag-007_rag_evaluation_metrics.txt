@@ -1,0 +1,31 @@
+Title: RAG Evaluation Metrics
+Category: evaluation
+Keywords: evaluation, metrics, retrieval, generation, faithfulness
+
+Content:
+
+                Evaluating RAG systems requires multiple metrics to assess different aspects:
+                
+                Retrieval Metrics:
+                - Recall@K: Proportion of relevant documents in top K results
+                - Mean Reciprocal Rank (MRR): Average reciprocal rank of first relevant document
+                - Normalized Discounted Cumulative Gain (NDCG): Measures ranking quality
+                
+                Generation Metrics:
+                - ROUGE Scores: Measures overlap with reference texts
+                - BLEU Score: Precision-based text similarity metric
+                - BERTScore: Semantic similarity using BERT embeddings
+                
+                End-to-End Metrics:
+                - Faithfulness: How well generated text reflects retrieved content
+                - Answer Relevance: How directly the answer addresses the question
+                - Context Utilization: How effectively retrieved context is used
+                
+                Human Evaluation:
+                - Factual Accuracy: Correctness of generated information
+                - Completeness: Thoroughness of the answer
+                - Clarity: Readability and coherence of response
+                
+                Tool-specific evaluation frameworks often provide built-in metrics for 
+                comprehensive RAG system assessment across these dimensions.
+                

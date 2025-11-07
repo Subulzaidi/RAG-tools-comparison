@@ -1,0 +1,65 @@
+framework,query,answer,sources_count,query_time,success
+LangChain Simple,What is Retrieval-Augmented Generation?,"Based on relevant documents: Document 1: Title: Retrieval-Augmented Generation Fundamentals
+Category: fundamentals
+Keywords: rag, retrieval, ... Document 2: Title: Self-RAG Architecture
+Category: architectures
+Keywords: self-rag, reflective, verification, a... ",2,0.0,True
+LlamaIndex Simple,What is Retrieval-Augmented Generation?,"Based on relevant documents: Document 1: Title: Retrieval-Augmented Generation Fundamentals
+Category: fundamentals
+Keywords: rag, retrieval, ... Document 2: Title: Self-RAG Architecture
+Category: architectures
+Keywords: self-rag, reflective, verification, a... Document 3: Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture,... ",3,0.0,True
+LangChain Simple,Explain Traditional RAG architecture,"Based on relevant documents: Document 1: Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture,... Document 2: Title: Self-RAG Architecture
+Category: architectures
+Keywords: self-rag, reflective, verification, a... Document 3: Title: GraphRAG Architecture
+Category: architectures
+Keywords: graphrag, knowledge graph, graph retr... ",3,0.0,True
+LlamaIndex Simple,Explain Traditional RAG architecture,"Based on relevant documents: Document 1: Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture,... Document 2: Title: Self-RAG Architecture
+Category: architectures
+Keywords: self-rag, reflective, verification, a... Document 3: Title: Corrective RAG (CRAG)
+Category: architectures
+Keywords: corrective rag, crag, correctness ass... ",3,0.0,True
+LangChain Simple,How does Self-RAG improve upon Traditional RAG?,"Based on relevant documents: Document 1: Title: Self-RAG Architecture
+Category: architectures
+Keywords: self-rag, reflective, verification, a... Document 2: Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture,... Document 3: Title: Corrective RAG (CRAG)
+Category: architectures
+Keywords: corrective rag, crag, correctness ass... ",3,0.0,True
+LlamaIndex Simple,How does Self-RAG improve upon Traditional RAG?,"Based on relevant documents: Document 1: Title: Self-RAG Architecture
+Category: architectures
+Keywords: self-rag, reflective, verification, a... Document 2: Title: Corrective RAG (CRAG)
+Category: architectures
+Keywords: corrective rag, crag, correctness ass... Document 3: Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture,... ",3,0.0,True
+LangChain Simple,What are the main RAG implementation tools?,"Based on relevant documents: Document 1: Title: RAG Implementation Tools Comparison
+Category: tools
+Keywords: llamaindex, langchain, haystack... Document 2: Title: Retrieval-Augmented Generation Fundamentals
+Category: fundamentals
+Keywords: rag, retrieval, ... ",2,0.0,True
+LlamaIndex Simple,What are the main RAG implementation tools?,"Based on relevant documents: Document 1: Title: RAG Implementation Tools Comparison
+Category: tools
+Keywords: llamaindex, langchain, haystack... Document 2: Title: Retrieval-Augmented Generation Fundamentals
+Category: fundamentals
+Keywords: rag, retrieval, ... Document 3: Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture,... ",3,0.0,True
+LangChain Simple,What evaluation metrics are used for RAG systems?,"Based on relevant documents: Document 1: Title: RAG Evaluation Metrics
+Category: evaluation
+Keywords: evaluation, metrics, retrieval, generat... Document 2: Title: RAG Implementation Tools Comparison
+Category: tools
+Keywords: llamaindex, langchain, haystack... ",2,0.0,True
+LlamaIndex Simple,What evaluation metrics are used for RAG systems?,"Based on relevant documents: Document 1: Title: RAG Evaluation Metrics
+Category: evaluation
+Keywords: evaluation, metrics, retrieval, generat... Document 2: Title: RAG Implementation Tools Comparison
+Category: tools
+Keywords: llamaindex, langchain, haystack... Document 3: Title: Traditional RAG Architecture
+Category: architectures
+Keywords: traditional rag, architecture,... ",3,0.0,True

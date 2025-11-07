@@ -1,0 +1,36 @@
+Title: RAG Implementation Tools Comparison
+Category: tools
+Keywords: llamaindex, langchain, haystack, tools, comparison
+
+Content:
+
+                Various tools and frameworks are available for implementing RAG systems:
+                
+                LlamaIndex:
+                - Specialized for data ingestion and retrieval
+                - Strong document processing capabilities
+                - Flexible query engines and retrievers
+                - Good for structured and semi-structured data
+                
+                LangChain:
+                - Comprehensive framework for LLM applications
+                - Extensive integration with various models and tools
+                - Flexible chain composition
+                - Strong community and ecosystem
+                
+                Haystack:
+                - End-to-end framework for question answering
+                - Production-ready pipelines
+                - Good monitoring and evaluation tools
+                - Strong focus on scalability
+                
+                Key Differences:
+                - LlamaIndex: Best for document-heavy applications with complex retrieval needs
+                - LangChain: Most flexible for building complex LLM workflows
+                - Haystack: Strongest for production QA systems and monitoring
+                
+                Performance Considerations:
+                - Retrieval accuracy varies based on embedding models and chunking strategies
+                - Generation quality depends on the base LLM and context optimization
+                - Latency differences in retrieval and generation components
+                

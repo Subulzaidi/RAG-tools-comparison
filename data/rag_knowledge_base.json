@@ -1,0 +1,15 @@
+[
+  {
+    "id": "rag-001",
+    "title": "Retrieval-Augmented Generation Fundamentals",
+    "content": "\n                Retrieval-Augmented Generation (RAG) is a natural language processing technique that combines \n                information retrieval with text generation. RAG was introduced by Meta AI in 2020 to enhance \n                large language models by providing them with access to external knowledge sources.\n                \n                The core RAG architecture consists of two main components:\n                1. Retriever: Responsible for fetching relevant documents from a knowledge base\n                2. Generator: A language model that generates responses based on retrieved documents\n                ",
+    "category": "fundamentals",
+    "keywords": [
+      "rag",
+      "retrieval",
+      "generation",
+      "architecture",
+      "fundamentals"
+    ]
+  }
+]
