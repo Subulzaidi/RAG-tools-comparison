@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+
+llama-index
+llama-index-embeddings-openai
+
+farm-haystack
+sentence-transformers
+
+python-dotenv
